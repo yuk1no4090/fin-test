@@ -1,0 +1,5 @@
+simulation_trade_date,ticker,target_weight,reason
+2026-07-08,SPY,0.3,equity ETF above moving average
+2026-07-08,QQQ,0.3,equity ETF above moving average
+2026-07-08,IWM,0.3,equity ETF above moving average
+2026-07-08,BIL,0.1,defensive cash reserve
